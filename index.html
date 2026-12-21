@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vatsal & Urvashi</title>
-<meta name="claude:search" content="A tiny wedding invitation game: tap to make the groom's little white horse hop over a dhol, mithai boxes and a pair of juttis on the way from Andheri to Juhu, picking up pink orchids, until he reaches the bride under an orchid arch. Then the card opens in a frame of pink orchids, with a swipeable page each for the Sangeet and the Wedding, map links and calendar reminders. Also known as a baraat runner, a one-tap runner game or a wedding e-invite game.">
+<meta name="claude:search" content="A tiny wedding invitation game: tap to make the groom's little white horse hop over a dhol, mithai boxes and a pair of juttis on the way from Andheri to Juhu, picking up pink peonies, until he reaches the bride under a peony arch. Then the card opens in a frame of pink peonies, with a swipeable page each for the Sangeet and the Wedding, map links and calendar reminders. Also known as a baraat runner, a one-tap runner game or a wedding e-invite game.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Sangeet on 24 January and Wedding on 27 January 2027, Mumbai. A ten-second baraat, then the card.">
 <meta property="og:type" content="website">
@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://salcarsmm.github.io/vatsalwedsuwu/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="a/orchid.webp">
+<link rel="icon" href="a/peony.webp">
 <link rel="preload" href="a/f/imbue.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Imbue;src:url(a/f/imbue.woff2) format('woff2');font-weight:100 900;font-display:swap}
@@ -65,7 +65,7 @@ body.pop .cn{animation:pulse 1s ease both}
   <header id="head">
     <small>The baraat is running a little late.</small>
     <h1>Vatsal <img src="a/amp.webp" width="202" height="241" alt="&amp;"> Urvashi</h1>
-    <p id="sub">Help his ghodi hop from Andheri to Juhu. Ten seconds, promise.</p>
+    <p id="sub">Hop from Andheri to Juhu, picking up Urvashi's favourite peonies. Ten seconds, promise.</p>
   </header>
   <canvas id="cv" aria-label="Game: the groom rides his horse toward the bride. Tap to jump."></canvas>
   <div id="foot">
@@ -75,7 +75,7 @@ body.pop .cn{animation:pulse 1s ease both}
 </main>
 
 <style>
-#card{position:fixed;inset:0;z-index:4;background:#fff;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;text-align:center;padding:clamp(80px,10.5vh,140px) 22px clamp(112px,15vh,170px);-webkit-user-select:text;user-select:text}
+#card{position:fixed;inset:0;z-index:4;background:#fff;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;text-align:center;padding:clamp(88px,11.5vh,148px) 22px clamp(112px,15vh,170px);-webkit-user-select:text;user-select:text}
 .wash{position:fixed;inset:0;z-index:-1;pointer-events:none}
 #washA{background:linear-gradient(170deg,#fff2f8,#fff8f1)}
 #washB{background:linear-gradient(160deg,#fcedf6 0%,#eef1ff 36%,#eaf7f0 68%,#fffae3 100%);opacity:0}
@@ -87,7 +87,7 @@ body.pop .cn{animation:pulse 1s ease both}
 .pages::-webkit-scrollbar{display:none}
 .pg{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;padding:0 30px}
 .pg p{margin:0}
-.tag{color:var(--grey);font-size:18px;margin:0 0 12px!important}
+.tag{color:var(--grey);font-size:18px;margin:0 0 10px!important}
 .lead{color:var(--grey);font-size:17px}
 .ev{font:italic 500 clamp(38px,10.5vw,46px)/1.05 Lora,Georgia,serif;color:var(--text);margin:0 0 10px}
 .dt{font-size:19px;line-height:1.45}
@@ -96,18 +96,19 @@ body.pop .cn{animation:pulse 1s ease both}
 .loc svg,.cal svg{width:.8em;height:.8em;vertical-align:-.05em;margin-left:.3em;fill:var(--pink)}
 .theme{margin-top:14px!important;font-size:18px;display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}
 .sw{display:inline-flex;gap:5px}.sw i{width:15px;height:15px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(59,42,38,.14)}
-.cal{margin-top:20px;display:flex;flex-direction:column;align-items:center}
+.cal{margin-top:16px;display:flex;flex-direction:column;align-items:center}
 .cal .btn{font-size:17px;min-height:46px;padding:0 24px}
 .cal .btn svg{fill:var(--ink);margin:0 .4em 0 0}
-.alt{font-size:14px;color:var(--grey);min-height:42px;display:inline-flex;align-items:center;text-decoration:underline dotted;text-underline-offset:4px}
+.alt{font-size:14px;color:var(--grey);min-height:40px;display:inline-flex;align-items:center;text-decoration:underline dotted;text-underline-offset:4px}
 .bless{margin-top:6px!important;color:var(--grey);font-size:17px}
-.tabs{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:14px}
-.tabs button{appearance:none;border:0;background:none;min-height:44px;padding:0 6px;font-size:17px;color:var(--grey);cursor:pointer}
-.tabs button.on{color:var(--ink)}
-.trk{width:46px;height:5px;border-radius:9px;background:#f7d3e6;position:relative}
-.trk i{position:absolute;left:0;top:0;width:50%;height:100%;border-radius:9px;background:var(--pink);transform:translateX(calc(var(--p,0)*100%))}
-.foot{margin:18px 0 0;font-size:14px;color:var(--grey)}
-.foot .link{font-size:14px;min-height:40px;padding:0 6px}
+.tabs{position:relative;display:grid;grid-template-columns:1fr 1fr;width:min(100%,250px);margin:16px auto 0;padding:4px;border-radius:999px;background:rgba(255,255,255,.75);box-shadow:inset 0 0 0 1.5px #f6c6df}
+.tabs i{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:var(--pink);transform:translateX(calc(var(--p,0)*100%));pointer-events:none}
+.tabs button{position:relative;appearance:none;border:0;background:none;min-height:42px;font-size:17px;color:var(--grey);cursor:pointer;transition:color .2s}
+.tabs button.on{color:var(--ink);font-weight:500}
+.util{position:absolute;top:34px;left:0;right:0;margin:auto;width:max-content;display:flex;align-items:center;gap:2px;white-space:nowrap;z-index:2}
+.util .link{font-size:14px;min-height:42px;padding:0 8px;display:inline-flex;align-items:center;gap:5px;text-decoration:none;color:var(--grey)}
+.util svg{width:13px;height:13px;fill:none;stroke:var(--pink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
 #fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
 @media (prefers-reduced-motion:no-preference){
 #card .nm span,#card .amp,#card .rv{opacity:0}
@@ -123,7 +124,7 @@ body.pop .cn{animation:pulse 1s ease both}
 <section id="card" hidden aria-label="The invitation">
   <div class="wash" id="washA"></div><div class="wash" id="washB"></div>
   <h2 class="names" aria-label="Vatsal and Urvashi"><span class="nm" id="n1">VATSAL</span><img class="amp" src="a/amp.webp" width="202" height="241" alt=""><span class="nm" id="n2">URVASHI</span></h2>
-  <nav class="tabs rv" style="--d:0" aria-label="Events"><button type="button" data-i="0" class="on">Sangeet</button><span class="trk" aria-hidden="true"><i></i></span><button type="button" data-i="1">Wedding</button></nav>
+  <nav class="tabs rv" style="--d:0" aria-label="Events"><i aria-hidden="true"></i><button type="button" data-i="0" class="on" aria-pressed="true">Sangeet</button><button type="button" data-i="1" aria-pressed="false">Wedding</button></nav>
   <div class="pages rv" id="pages" style="--d:1">
     <article class="pg" aria-label="Sangeet">
       <p class="tag">An evening of melodies.</p>
@@ -146,7 +147,7 @@ body.pop .cn{animation:pulse 1s ease both}
       <p class="bless">Blessings over belongings, always.</p>
     </article>
   </div>
-  <p class="foot rv" style="--d:2"><span id="got"></span><button class="link" id="again" type="button">play again</button> · <a class="link" id="save" href="card.jpg" download="Vatsal-and-Urvashi-invite.jpg">save the card</a></p>
+  <nav class="util rv" style="--d:2" aria-label="More"><button class="link" id="again" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v5h5"/></svg>replay</button><a class="link" id="save" href="card.jpg" download="Vatsal-and-Urvashi-invite.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>save card</a></nav>
 </section>
 <canvas id="fx" aria-hidden="true"></canvas>
 
@@ -155,7 +156,7 @@ body.pop .cn{animation:pulse 1s ease both}
 const $=s=>document.querySelector(s);
 const cv=$('#cv'),ctx=cv.getContext('2d'),fx=$('#fx'),fc=fx.getContext('2d'),card=$('#card');
 const C={ink:'#3b2a26',pink:'#ff7fca',deep:'#e8389a',red:'#e3134f',yel:'#fff27a',yelD:'#ecd23a',blush:'#ffb0d8',ivory:'#fffaf2',cream:'#fff4de',skin:'#f3c6a5',pale:'#ffedf6',pale2:'#ffe3f0'};
-const orchid=new Image();orchid.src='a/orchid.webp';
+const peonyImg=new Image();peonyImg.src='a/peony.webp';
 const VH=262,GY=214,SPEED=185,START=122,BX=1560,TOTAL=7;
 const OBS=[[430,'dhol'],[735,'mithai'],[1015,'jutti'],[1295,'gamla']];
 const ORC=[[285,72],[436,128],[588,74],[741,134],[875,70],[1019,112],[1301,134]];
@@ -190,7 +191,7 @@ function line(pts,col,lw){ctx.beginPath();ctx.moveTo(pts[0],pts[1]);for(let i=2;
 function limb(pts,fill,lw){line(pts,C.ink,lw+2.6);line(pts,fill,lw)}
 function ell(x,y,rx,ry,rot){ctx.beginPath();ctx.ellipse(x,y,rx,ry,rot||0,0,Math.PI*2)}
 function circ(x,y,r){ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2)}
-function orch(x,y,s,rot,c){if(!orchid.complete||!orchid.naturalWidth)return;c=c||ctx;c.save();c.translate(x,y);if(rot)c.rotate(rot);const w=s*orchid.naturalWidth/orchid.naturalHeight;c.drawImage(orchid,-w/2,-s/2,w,s);c.restore()}
+function bloom(x,y,s,rot,c){if(!peonyImg.complete||!peonyImg.naturalWidth)return;c=c||ctx;c.save();c.translate(x,y);if(rot)c.rotate(rot);const w=s*peonyImg.naturalWidth/peonyImg.naturalHeight;c.drawImage(peonyImg,-w/2,-s/2,w,s);c.restore()}
 function star(x,y,r,col,c){c=c||ctx;c.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4,rr2=i%2?r*.38:r;c.lineTo(x+Math.cos(a)*rr2,y+Math.sin(a)*rr2)}c.closePath();c.fillStyle=col;c.fill()}
 function heart(x,y,s,col){ctx.beginPath();ctx.moveTo(x,y+s*.35);ctx.bezierCurveTo(x-s*1.1,y-s*.35,x-s*.45,y-s*1.05,x,y-s*.45);ctx.bezierCurveTo(x+s*.45,y-s*1.05,x+s*1.1,y-s*.35,x,y+s*.35);ctx.fillStyle=col;ctx.fill()}
 function flower(x,y,r,col){ctx.fillStyle=col;for(let i=0;i<5;i++){const a=i*1.2566-1.57;circ(x+Math.cos(a)*r,y+Math.sin(a)*r,r*.8);ctx.fill()}ctx.fillStyle=C.red;circ(x,y,r*.55);ctx.fill()}
@@ -219,8 +220,8 @@ function arch(){
   const L=BX-100,R=BX+44,cx=(L+R)/2,rx=(R-L)/2,top=GY-104;
   ctx.beginPath();ctx.moveTo(L,GY);ctx.lineTo(L,top);ctx.ellipse(cx,top,rx,50,0,Math.PI,0);ctx.lineTo(R,GY);
   ctx.strokeStyle=C.yelD;ctx.lineWidth=6.5;ctx.lineCap='round';ctx.stroke();ctx.strokeStyle=C.yel;ctx.lineWidth=4;ctx.stroke();
-  for(let i=0;i<=10;i++){const a=Math.PI+i*Math.PI/10,x=cx+Math.cos(a)*rx,y=top+Math.sin(a)*50;if(i%2)star(x,y,5,C.yelD);else orch(x,y,i===5?30:22,Math.sin(i)*.4)}
-  for(const px of[L,R])for(let y=GY-22;y>top;y-=26)orch(px,y,16,.3)
+  for(let i=0;i<=10;i++){const a=Math.PI+i*Math.PI/10,x=cx+Math.cos(a)*rx,y=top+Math.sin(a)*50;if(i%2)star(x,y,5,C.yelD);else bloom(x,y,i===5?30:23,Math.sin(i)*.25)}
+  for(const px of[L,R])for(let y=GY-22;y>top;y-=26)bloom(px,y,17,.15)
 }
 
 /* ---------- characters ---------- */
@@ -300,7 +301,7 @@ function hurdle(o){
   else if(o.k==='jutti'){for(const dx of[-8,7]){ctx.beginPath();ctx.moveTo(dx-8,-1);ctx.lineTo(dx+6,-1);ctx.quadraticCurveTo(dx+12,-2,dx+13,-9);ctx.quadraticCurveTo(dx+8,-6,dx+4,-8);ctx.quadraticCurveTo(dx-2,-12,dx-8,-8);ctx.closePath();fs(dx<0?C.pink:C.deep,C.ink,1.3);
     circ(dx,-5,1);ctx.fillStyle=C.yel;ctx.fill();circ(dx+4,-5,1);ctx.fill()}}
   else{ctx.beginPath();ctx.moveTo(-11,-15);ctx.lineTo(11,-15);ctx.lineTo(8,0);ctx.lineTo(-8,0);ctx.closePath();fs(C.cream,C.ink);line([-10,-10,10,-10],C.pink,3);
-    ctx.beginPath();ctx.moveTo(0,-15);ctx.quadraticCurveTo(-3,-24,2,-30);ctx.strokeStyle='#9bbf5a';ctx.lineWidth=1.6;ctx.stroke();orch(2,-32,17,.2)}
+    ctx.beginPath();ctx.moveTo(0,-15);ctx.quadraticCurveTo(-3,-24,2,-30);ctx.strokeStyle='#9bbf5a';ctx.lineWidth=1.6;ctx.stroke();bloom(2,-32,18,.1)}
   ctx.restore();
 }
 
@@ -338,16 +339,17 @@ function draw(){
   ctx.setTransform(S*DPR,0,0,S*DPR,0,0);ctx.clearRect(0,0,VW,VH);
   backdrop();ctx.save();ctx.translate(-camX,0);
   ground();sign(42,'ANDHERI W');sign(BX+76,'JUHU');arch();
-  for(const p of orc)if(!p.got)orch(p.x,GY-p.y+Math.sin(tm*3+p.x)*3,26,Math.sin(tm*2+p.x)*.15);
+  for(const p of orc)if(!p.got)bloom(p.x,GY-p.y+Math.sin(tm*3+p.x)*3,28,Math.sin(tm*2+p.x)*.12);
   for(const o of obs)hurdle(o);
   const g=st==='meet'?clamp((meetT-.3)/.65,0,1):0;
   bride(BX,GY,g>0?1:-1);
   const run=st==='run';horse(gx,GY-h,run);groom(gx,GY-h,run,g>=1);
   if(g>0&&g<1){const sx=BX-10,sy=GY-30,ex=gx-3,ey=GY-68,u=g*g*(3-2*g);garland(sx+(ex-sx)*u,sy+(ey-sy)*u-Math.sin(u*Math.PI)*42,0)}
   for(const p of parts){const a=1-p.t/p.l;ctx.globalAlpha=Math.max(0,a);
-    if(p.k==='s')star(p.x,p.y,p.r,p.c);else if(p.k==='h')heart(p.x+Math.sin(p.t*5)*4,p.y,p.s,C.pink);else if(p.k==='p')orch(p.x,p.y,14,p.rot);else{circ(p.x,p.y,2.4);ctx.fillStyle='#f3e6d6';ctx.fill()}}
+    if(p.k==='s')star(p.x,p.y,p.r,p.c);else if(p.k==='h')heart(p.x+Math.sin(p.t*5)*4,p.y,p.s,C.pink);else if(p.k==='p')bloom(p.x,p.y,15,p.rot);else{circ(p.x,p.y,2.4);ctx.fillStyle='#f3e6d6';ctx.fill()}}
   ctx.globalAlpha=1;ctx.restore();
-  if(st!=='intro'){orch(VW-58,22,24,-.15);ctx.fillStyle=C.ink;ctx.font='italic 500 18px Lora,Georgia,serif';ctx.textAlign='left';ctx.textBaseline='middle';ctx.fillText(got+'/'+TOTAL,VW-42,23)}
+  if(st==='run'){bloom(VW-58,22,24,-.1);ctx.fillStyle=C.ink;ctx.font='italic 500 18px Lora,Georgia,serif';ctx.textAlign='left';ctx.textBaseline='middle';ctx.fillText(got+'/'+TOTAL,VW-42,23)}
+  if(st==='meet'&&meetT>.95){const msg=got===TOTAL?'A full bouquet for Urvashi!':got?got+(got>1?' peonies':' peony')+' for Urvashi!':'Made it to Juhu!';ctx.globalAlpha=Math.min(1,(meetT-.95)*4);ctx.font='italic 500 17px Lora,Georgia,serif';const w=ctx.measureText(msg).width+28;rr(VW/2-w/2,30,w,32,16);fs('#fff','#f8cfe4',1.5);ctx.fillStyle=C.ink;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(msg,VW/2,47);ctx.globalAlpha=1}
   if(st==='run'&&!jumped&&runT<4){ctx.globalAlpha=.6+.4*Math.sin(tm*6);ctx.fillStyle=C.deep;ctx.font='italic 17px Lora,Georgia,serif';ctx.textAlign='center';ctx.fillText('tap to hop!',VW/2,24);ctx.globalAlpha=1}
 }
 
@@ -358,14 +360,14 @@ function openCard(){
   st='card';card.hidden=false;card.scrollTop=0;fit();card.classList.remove('on');void card.offsetWidth;card.classList.add('on');
   document.body.classList.remove('pop');void document.body.offsetWidth;document.body.classList.add('pop');
   pages.scrollLeft=0;onPages();
-  $('#again').textContent=played?'play again':'play the baraat';
-  $('#got').textContent=played?got+'/'+TOTAL+' orchids · ':'';
+  $('#again').lastChild.textContent=played?'replay':'play the baraat';
+
   rainT=1.1;rain=[];
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setTimeout(()=>{if(st==='card'&&pages.scrollLeft<4){pages.scrollTo({left:56,behavior:'smooth'});setTimeout(()=>pages.scrollTo({left:0,behavior:'smooth'}),520)}},2300)}
 function rainStep(dt){
   if(rainT>0){rainT-=dt;if(Math.random()<dt*8)rain.push({x:rand(0,W),y:-20,vx:rand(-20,20),vy:rand(170,270),r:rand(0,6),vr:rand(-2,2),s:rand(16,28),o:Math.random()<.6})}
   fc.setTransform(DPR,0,0,DPR,0,0);fc.clearRect(0,0,W,H);if(!rain.length)return;
-  for(const p of rain){p.x+=(p.vx+Math.sin(p.y/40)*20)*dt;p.y+=p.vy*dt;p.r+=p.vr*dt;if(p.o)orch(p.x,p.y,p.s,p.r,fc);else star(p.x,p.y,p.s*.22,C.yelD,fc)}
+  for(const p of rain){p.x+=(p.vx+Math.sin(p.y/40)*20)*dt;p.y+=p.vy*dt;p.r+=p.vr*dt;if(p.o)bloom(p.x,p.y,p.s,p.r,fc);else star(p.x,p.y,p.s*.22,C.yelD,fc)}
   rain=rain.filter(p=>p.y<H+30)}
 
 /* ---------- input ---------- */
@@ -376,7 +378,7 @@ $('#skip').addEventListener('click',()=>{ac();openCard()});
 $('#again').addEventListener('click',()=>{ac();card.classList.remove('on');card.hidden=true;rain=[];rainT=0;begin()});
 /* two pages: Sangeet and Wedding */
 const pages=$('#pages'),tabs=[...document.querySelectorAll('.tabs button')];
-function onPages(){const p=clamp(pages.scrollLeft/Math.max(1,pages.scrollWidth-pages.clientWidth),0,1);$('#washB').style.opacity=p;$('.tabs').style.setProperty('--p',p);tabs.forEach((b,i)=>b.classList.toggle('on',Math.round(p)===i))}
+function onPages(){const p=clamp(pages.scrollLeft/Math.max(1,pages.scrollWidth-pages.clientWidth),0,1);$('#washB').style.opacity=p;$('.tabs').style.setProperty('--p',p);tabs.forEach((b,i)=>{const on=Math.round(p)===i;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}
 const goPage=i=>pages.scrollTo({left:i*pages.clientWidth,behavior:'smooth'});
 pages.addEventListener('scroll',onPages,{passive:true});
 tabs.forEach(b=>b.addEventListener('click',()=>goPage(+b.dataset.i)));

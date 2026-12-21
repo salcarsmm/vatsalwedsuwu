@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vatsalwedsuwu//invite//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sangeet-2027@vatsalwedsuwu
+DTSTAMP:20261221T120000Z
+DTSTART:20270124T123000Z
+DTEND:20270124T173000Z
+SUMMARY:Vatsal & Urvashi's Sangeet
+LOCATION:CCDN\, Andheri West\, Mumbai
+DESCRIPTION:An evening of melodies. From 6 PM onwards.\n\nYour invite: ht
+ tps://salcarsmm.github.io/vatsalwedsuwu/
+URL:https://salcarsmm.github.io/vatsalwedsuwu/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sangeet tomorrow\, from 6 PM
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sangeet today\, from 6 PM
+TRIGGER:-PT8H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

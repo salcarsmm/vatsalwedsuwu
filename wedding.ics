@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vatsalwedsuwu//invite//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-2027@vatsalwedsuwu
+DTSTAMP:20261221T120000Z
+DTSTART:20270127T113000Z
+DTEND:20270127T173000Z
+SUMMARY:Vatsal & Urvashi's Wedding
+LOCATION:JVPD Grounds\, Juhu\, Mumbai
+DESCRIPTION:An evening of promises. From 5 PM onwards. Theme: pastels. Bl
+ essings over belongings\, always.\n\nYour invite: https://salcarsmm.githu
+ b.io/vatsalwedsuwu/
+URL:https://salcarsmm.github.io/vatsalwedsuwu/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wedding tomorrow\, from 5 PM
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wedding today\, from 5 PM. Theme: pastels
+TRIGGER:-PT7H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
